@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ziv Hadady 👋
+# Hi, I'm Ziv  👋
 
 ### DevOps & Cloud Infrastructure Engineer · Tel Aviv-Yafo, Israel
 
